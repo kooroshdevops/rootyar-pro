@@ -1,0 +1,30 @@
+# Router backups/exported state and secrets
+*.bak
+*.before
+*.backup
+*.tar.gz
+*.tgz
+*.zip
+*.rrd
+*.log
+*.pcap
+*.pcapng
+*.pem
+*.key
+*.p12
+*.ovpn
+.env
+.env.*
+config.local.*
+*.local.yaml
+*.local.json
+/backups/
+/private/
+/runtime/
+/router-export/
+
+# Test/build artifacts
+__pycache__/
+.pytest_cache/
+*.pyc
+node_modules/
